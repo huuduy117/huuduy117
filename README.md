@@ -1,4 +1,4 @@
-<h1 align="center">👋 Hi, I'm Duy Nguyen (Võ Nguyễn Hữu Duy)</h1>
+<h1 align="center">👋 Hi, I'm Duy Nguyen (YW July)</h1>
 <h3 align="center">Information Systems Graduate | Full-Stack Developer & Aspiring SDET</h3>
 
 <p align="center">
@@ -36,11 +36,10 @@
 
 ### 📊 GitHub Stats
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=huuduy117&show_icons=true&theme=radical&hide_border=true" alt="Duy's GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=huuduy117&theme=radical&layout=compact&hide_border=true" alt="Top Languages" />
+  <img src="https://streak-stats.demolab.com/?user=huuduy117&theme=radical&hide_border=true" alt="GitHub Streak" />
 </p>
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=huuduy117&theme=radical&hide_border=true" alt="GitHub Streak" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=huuduy117&theme=tokyo-night&hide_border=true" alt="GitHub Activity Graph" />
 </p>
 
 ---
